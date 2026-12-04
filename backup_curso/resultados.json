@@ -1,0 +1,245 @@
+{
+  "1097376": {
+    "type": "url",
+    "name": "Link to the repository of course guides",
+    "kind": "link",
+    "target": "https://secretaria-virtual.uam.es/doa/consultaPublica/look%5Bconpub%5DBuscarPubGuiaDocAs?entradaPublica=true&idiomaPais=en.GB&_anoAcademico=2026&_centro=350&_planEstudio=873"
+  },
+  "1097380": {
+    "type": "resource",
+    "name": "Course presentation",
+    "kind": "file",
+    "target": "archivos/Course presentation.pdf"
+  },
+  "1097381": {
+    "type": "url",
+    "name": "Linear regression and gradient descent",
+    "kind": "link",
+    "target": "https://luisferuam.github.io/DLFBT/linear_regression/linear_regression.html"
+  },
+  "1097382": {
+    "type": "url",
+    "name": "Logistic regression",
+    "kind": "link",
+    "target": "https://luisferuam.github.io/DLFBT/logistic_regression/logistic_regression.html"
+  },
+  "1097383": {
+    "type": "url",
+    "name": "Non-linear models",
+    "kind": "link",
+    "target": "https://luisferuam.github.io/DLFBT/non_linear_models/non_linear_models.html"
+  },
+  "1097384": {
+    "type": "resource",
+    "name": "Introduction to Neural Networks",
+    "kind": "file",
+    "target": "archivos/Introduction to Neural Networks.pdf"
+  },
+  "1097385": {
+    "type": "url",
+    "name": "Lab assignment 1 (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/github/samanemami/DLFBT-LAB/blob/main/Lab1/lab1_2026.ipynb",
+    "local": "archivos/notebooks/Lab assignment 1 (colab notebook).ipynb"
+  },
+  "1104054": {
+    "type": "resource",
+    "name": "Lab 1 Kickoff – Workflow, Code & Submission",
+    "kind": "file",
+    "target": "archivos/Lab 1 Kickoff – Workflow, Code & Submission.pdf"
+  },
+  "1105302": {
+    "type": "resource",
+    "name": "Lab 1 - How to code a linear regression model",
+    "kind": "file",
+    "target": "archivos/Lab 1 - How to code a linear regression model.pdf"
+  },
+  "1106217": {
+    "type": "resource",
+    "name": "Lab 1 - How to code a linear regression using TensorFlow",
+    "kind": "file",
+    "target": "archivos/Lab 1 - How to code a linear regression using TensorFlow.pdf"
+  },
+  "1097387": {
+    "type": "resource",
+    "name": "Shallow networks",
+    "kind": "file",
+    "target": "archivos/Shallow networks.pdf"
+  },
+  "1097388": {
+    "type": "resource",
+    "name": "Deep Feedforward Neural Networks",
+    "kind": "file",
+    "target": "archivos/Deep Feedforward Neural Networks.pdf"
+  },
+  "1097389": {
+    "type": "resource",
+    "name": "XOR contest",
+    "kind": "file",
+    "target": "archivos/XOR contest.pdf"
+  },
+  "1097391": {
+    "type": "url",
+    "name": "Lab assignment  2 (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/github/samanemami/DLFBT-LAB/blob/main/Lab2/lab2_2026.ipynb",
+    "local": "archivos/notebooks/Lab assignment  2 (colab notebook).ipynb"
+  },
+  "1116294": {
+    "type": "resource",
+    "name": "Second Exam – Answer Key",
+    "kind": "file",
+    "target": "archivos/Second Exam – Answer Key.pdf"
+  },
+  "1116295": {
+    "type": "resource",
+    "name": "Second Exam – Questions",
+    "kind": "file",
+    "target": "archivos/Second Exam – Questions.pdf"
+  },
+  "1097393": {
+    "type": "resource",
+    "name": "Optimization techniques",
+    "kind": "file",
+    "target": "archivos/Optimization techniques.pdf"
+  },
+  "1097394": {
+    "type": "resource",
+    "name": "Important aspects for the evaluation of weeks 2-4",
+    "kind": "file",
+    "target": "archivos/Important aspects for the evaluation of weeks 2-4.pdf"
+  },
+  "1097396": {
+    "type": "resource",
+    "name": "Recurrent Neural Networks (Slides)",
+    "kind": "file",
+    "target": "archivos/Recurrent Neural Networks (Slides).pdf"
+  },
+  "1097397": {
+    "type": "url",
+    "name": "Recurrent neural networks (colab notebook)",
+    "kind": "link",
+    "target": "https://luisferuam.github.io/DLFBT/recurrent_neural_networks/recurrent_neural_networks.html"
+  },
+  "1097400": {
+    "type": "resource",
+    "name": "Convolutional Neural Networks (Slides)",
+    "kind": "file",
+    "target": "archivos/Convolutional Neural Networks (Slides).pdf"
+  },
+  "1097401": {
+    "type": "url",
+    "name": "CNN examples (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/github/luisferuam/luisferuam.github.io/blob/master/DLFBT/cnn_examples.ipynb",
+    "local": "archivos/notebooks/CNN examples (colab notebook).ipynb"
+  },
+  "1097409": {
+    "type": "url",
+    "name": "Final project (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/github/samanemami/DLFBT-LAB/blob/main/Final_project/lab3_2026.ipynb",
+    "local": "archivos/notebooks/Final project (colab notebook).ipynb"
+  },
+  "1114673": {
+    "type": "url",
+    "name": "Project README.md",
+    "kind": "link",
+    "target": "https://github.com/samanemami/DLFBT-LAB/tree/main/Final_project#readme"
+  },
+  "1097405": {
+    "type": "resource",
+    "name": "Hyperparameter tuning (slides)",
+    "kind": "file",
+    "target": "archivos/Hyperparameter tuning (slides).pdf"
+  },
+  "1097406": {
+    "type": "url",
+    "name": "Keras Tuner (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/drive/1J277OM_WyzTyrS8tyuOMHQv_sTG6cWUN?usp=sharing",
+    "local": "archivos/notebooks/Keras Tuner (colab notebook).ipynb"
+  },
+  "1097407": {
+    "type": "url",
+    "name": "Tensorboard (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/drive/1C04hH2ytR03WlJvjY36uN82CSIDSD74H?usp=sharing",
+    "local": "archivos/notebooks/Tensorboard (colab notebook).ipynb"
+  },
+  "1097408": {
+    "type": "url",
+    "name": "HParams Dashboard (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/drive/15ueG8TAEsA8A-3hJ5jPvchIyyQxsD_Wz?usp=sharing",
+    "local": "archivos/notebooks/HParams Dashboard (colab notebook).ipynb"
+  },
+  "1097417": {
+    "type": "resource",
+    "name": "Introduction to Deep RL (slides)",
+    "kind": "file",
+    "target": "archivos/Introduction to Deep RL (slides).pdf"
+  },
+  "1097418": {
+    "type": "url",
+    "name": "DQN example (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/drive/12BjhI8Q_G8Y4cWETKruL34GLRXZJxHKM",
+    "local": "archivos/notebooks/DQN example (colab notebook).ipynb"
+  },
+  "1097419": {
+    "type": "resource",
+    "name": "DQN video - cartpole",
+    "kind": "file",
+    "target": "archivos/DQN video - cartpole.mp4"
+  },
+  "1097421": {
+    "type": "url",
+    "name": "PG example (colab notebook)",
+    "kind": "link",
+    "target": "https://colab.research.google.com/drive/1Irf2Of66ZwccCyRJpi7NAf0XK3Sv3d_M?usp=sharing",
+    "local": "archivos/notebooks/PG example (colab notebook).ipynb"
+  },
+  "1097422": {
+    "type": "resource",
+    "name": "PG video - cartpole",
+    "kind": "file",
+    "target": "archivos/PG video - cartpole.mp4"
+  },
+  "1097423": {
+    "type": "resource",
+    "name": "[2020-2021] Solutions to exercises 1-5.",
+    "kind": "file",
+    "target": "archivos/[2020-2021] Solutions to exercises 1-5..pdf"
+  },
+  "1097424": {
+    "type": "resource",
+    "name": "[2020-2021] Solutions to exercises 6-10.",
+    "kind": "file",
+    "target": "archivos/[2020-2021] Solutions to exercises 6-10..pdf"
+  },
+  "1097425": {
+    "type": "resource",
+    "name": "[2024-2025] Solutions to exercises 6-10.",
+    "kind": "file",
+    "target": "archivos/[2024-2025] Solutions to exercises 6-10..pdf"
+  },
+  "1097426": {
+    "type": "resource",
+    "name": "[2021-2022] Exam solutions (part 1)",
+    "kind": "file",
+    "target": "archivos/[2021-2022] Exam solutions (part 1).pdf"
+  },
+  "1120934": {
+    "type": "resource",
+    "name": "Grades final exam (October)",
+    "kind": "file",
+    "target": "archivos/Grades final exam (October).pdf"
+  },
+  "1121899": {
+    "type": "resource",
+    "name": "Final grades (exam + labs) for students who took the exam on October 16th",
+    "kind": "file",
+    "target": "archivos/Final grades (exam + labs) for students who took the exam on October 16th.pdf"
+  }
+}

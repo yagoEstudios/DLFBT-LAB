@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deep Learning Fundamentals — UAM (backup)</title>
+<style>
+:root{
+  --bg:#f4f5f7; --card:#ffffff; --txt:#1d2433; --mut:#6b7280;
+  --acc:#2563eb; --acc-soft:#eff4ff; --line:#e5e7eb; --shadow:0 1px 3px rgba(16,24,40,.06),0 1px 2px rgba(16,24,40,.04);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--txt)}
+header{padding:56px 24px 44px;background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 55%,#3b82f6 100%);color:#fff;text-align:center}
+header .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600;opacity:.82;margin:0 0 10px}
+header h1{margin:0 auto;max-width:720px;font-size:30px;line-height:1.25;font-weight:700}
+header p{margin:14px 0 0;opacity:.88;font-size:15px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-22px auto 40px;max-width:820px;background:var(--card);padding:16px;border-radius:14px;box-shadow:var(--shadow);position:relative}
+nav a{font-size:13px;color:var(--mut);text-decoration:none;padding:6px 12px;border-radius:8px;transition:.15s;font-weight:500}
+nav a:hover{background:var(--acc-soft);color:var(--acc)}
+section{margin-bottom:40px}
+h2{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:700;margin:0 0 16px;padding-bottom:0}
+.item{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;text-decoration:none;color:var(--txt);box-shadow:var(--shadow);transition:.18s}
+.item:hover{border-color:var(--acc);box-shadow:0 6px 18px rgba(37,99,235,.12);transform:translateY(-1px)}
+.ic{font-size:20px;flex:none;width:28px;text-align:center}
+.nm{flex:1;font-weight:500}
+.ftype{font-size:12px;color:var(--mut);margin-right:10px;white-space:nowrap}
+.badge{font-size:10px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:#f1f3f5;color:var(--mut);white-space:nowrap}
+.badge.local{background:#e7f6ee;color:#0f9d58}
+.badge.colab{background:#fef3cd;color:#a06a00}
+.badge.externo{background:var(--acc-soft);color:var(--acc)}
+.ipynb{font-size:11px;font-weight:600;color:#a06a00;background:#fef3cd;padding:4px 9px;border-radius:999px;margin-right:8px;text-decoration:none;white-space:nowrap}
+.ipynb:hover{background:#fde9a8}
+.label{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:18px 22px;margin-bottom:12px;box-shadow:var(--shadow);font-size:15px;color:#374151}
+.label table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13.5px}
+.label th,.label td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.label th{background:#f8fafc;font-weight:600}
+.label a{color:var(--acc);text-decoration:none}
+.label a:hover{text-decoration:underline}
+.label h1,.label h2,.label h3,.label h4{color:var(--txt);margin:.5em 0;text-transform:none;letter-spacing:0;font-size:1.05em}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:40px 20px 56px}
+footer code{background:var(--card);border:1px solid var(--line);padding:2px 7px;border-radius:6px}
+@media(max-width:560px){header h1{font-size:23px}.ftype{display:none}}
+</style></head><body>
+<header><p class="eyebrow">Posgrado UAM · Grupo 519</p><h1>Deep Learning Fundamentals — UAM (backup)</h1>
+<p>Copia local del temario del curso</p></header>
+<div class="wrap">
+<nav><a href="#s0">Seleccionar sección Deep Learning fundamentals and basic tools (2026-2027) 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s1">Seleccionar sección Resources 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s2">Seleccionar sección Week 1 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s3">Seleccionar sección Lab assignment 1 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s4">Seleccionar sección Week 2 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s5">Seleccionar sección Week 3 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s6">Seleccionar sección Lab assignment 2 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s7">Seleccionar sección Week 4 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s8">Seleccionar sección Week 5 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s9">Seleccionar sección Lab assignment 3 (Final project) 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s10">Seleccionar sección Week 6 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s11">Seleccionar sección Past exams 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a>
+<a href="#s12">Seleccionar sección Grades 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</a></nav>
+<section id="s0"><h2>Seleccionar sección Deep Learning fundamentals and basic tools (2026-2027) 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="https://posgrado.uam.es/mod/forum/view.php?id=1097374" target="_blank"><span class="ic">💬</span><span class="nm">Announcements </span><span class="badge moodle">moodle</span></a></section>
+<section id="s1"><h2>Seleccionar sección Resources 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<div class="label"><div><div><p><span><b><span>Course guide</span></b></span></p></div>
+<a class="item" href="https://secretaria-virtual.uam.es/doa/consultaPublica/look%5Bconpub%5DBuscarPubGuiaDocAs?entradaPublica=true&amp;idiomaPais=en.GB&amp;_anoAcademico=2026&amp;_centro=350&amp;_planEstudio=873" target="_blank"><span class="ic">🔗</span><span class="nm">Link to the repository of course guides </span><span class="badge externo">externo</span></a>
+<div class="label"><div><div><p><span><strong><span>&nbsp;</span></strong></span><span><strong><span>Lecturers</span></strong></span></p>
+<div>&nbsp;</div>
+<p><strong>Dr. Luis F. Lago Fernández&nbsp;</strong>(coordinator)<br>Departamento de Ingeniería Informática<br>Escuela Politécnica Superior<br>Office: B-323<br>e-mail: <a href="mailto:%6cu%69%73%2e%6c%61%67%6f@%75%61m%2e%65s">luis.lago@uam.es</a><br><br><strong>Dr. Pablo Varona Martínez</strong><br>Departamento de Ingeniería Informática<br>Escuela Politécnica Superior<br><span>Office: B-320<br>e-mail:&nbsp;<span><a href="mailto:%70a%62l%6f.%76%61%72%6f%6e%61@%75a%6d%2e%65s">pablo.varona@uam.es</a></span></span></p>
+<p><strong>Dr. Seyedsaman (Saman) Emami</strong><br>Departamento de Ingeniería Informática<br>Escuela Politécnica Superior<br><span>Office: B-306<br></span>e-mail: <a href="mailto:%65%6da%6di%2e%73e%79%65%64%73%61m%61n@%75a%6d.%65%73">emami.seyedsaman@uam.es</a></p></div>
+<div class="label"><div><div><p><span><strong><span>Bibliography</span></strong></span></p>
+<p></p>
+<ul>
+<li>Dive into Deep Learning. Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola. Online book, 2024. <a href="https://d2l.ai/">https://d2l.ai/</a></li>
+<li>Deep Learning. Ian Goodfellow, Yoshua Bengio and Aaron Courville.&nbsp;<i>MIT Press, 2016.</i> <a href="http://www.deeplearningbook.org/">http://www.deeplearningbook.org/</a></li>
+<li>Neural Networks and Deep Learning. Michael Nielsen. <i>Online book, 2016.</i> <a href="http://neuralnetworksanddeeplearning.com/">http://neuralnetworksanddeeplearning.com/</a></li>
+<li>Hands-On Machine Learning with Scikit-Learn and TensorFlow. Aurelien Geron. <i>O'Reilly, 2017.</i></li>
+<li>Deep Learning with Python. Francois Chollet. <i>Manning, 2017.</i></li>
+</ul>
+<p><i>&nbsp;</i></p>
+<p></p></div>
+<div class="label"><div><div><p><strong><span>Course calendar</span></strong></p>
+<table border="1"><caption>&nbsp;</caption>
+<thead>
+<tr bgcolor="#f7ecdc">
+<th scope="col">Week</th>
+<th scope="col">Contents</th>
+<th scope="col">Lab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Week 1<br>Sep 7 - Sep 11&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td>
+<td>Introduction<br>Machine Learning Fundamentals<br>Linear and Logistic Regression<br>Gradient Descent&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</td>
+<td>L1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</td>
+</tr>
+<tr bgcolor="#f7ecdc">
+<td>Week 2<br>Sep 14 - Sep 18</td>
+<td>Neural Networks Basics<br>Shallow Networks<br>Backpropagation</td>
+<td>L1</td>
+</tr>
+<tr>
+<td>Week 3<br>Sep 21 - Sep 25</td>
+<td>Deep Neural Networks<br>Practical aspects of deep learning: activation functions, loss&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<br>functions, weight initialization<br>Batch normalization<br>Regularization techniques, dropout</td>
+<td>L2</td>
+</tr>
+<tr bgcolor="#f7ecdc">
+<td>Week 4<br>Sep 28 - Oct 02</td>
+<td>Optimization techniques: Stochastic Gradient Descent,&nbsp;<br>adaptive methods<br>Hyper-parameter tuning</td>
+<td>L2</td>
+</tr>
+<tr>
+<td>Week 5<br>Oct 05 - Oct 09</td>
+<td>Deep learning architectures: <br>Convolutional Neural Networks<br>Recurrent Neural Networks</td>
+<td>L3</td>
+</tr>
+<tr bgcolor="#f7ecdc">
+<td>Week 6<br>Oct 12 - Oct 16</td>
+<td>Deep learning architectures:&nbsp;<br>Autoencoders, GANs<br>Deep RL</td>
+<td>L3</td>
+</tr>
+<tr>
+<td>Oct 16</td>
+<td><strong>Final exam*</strong></td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p><br><strong>Note:</strong> this course schedule is tentative and may change. <br><strong>*The final exam will be on Friday, October 16th, at 16:00. No exam in January.</strong></p>
+<p></p></div></section>
+<section id="s2"><h2>Seleccionar sección Week 1 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="archivos/Course presentation.pdf"><span class="ic">📄</span><span class="nm">Course presentation </span><span class="badge local">local</span></a>
+<a class="item" href="https://luisferuam.github.io/DLFBT/linear_regression/linear_regression.html" target="_blank"><span class="ic">🔗</span><span class="nm">Linear regression and gradient descent </span><span class="badge externo">externo</span></a>
+<a class="item" href="https://luisferuam.github.io/DLFBT/logistic_regression/logistic_regression.html" target="_blank"><span class="ic">🔗</span><span class="nm">Logistic regression </span><span class="badge externo">externo</span></a>
+<a class="item" href="https://luisferuam.github.io/DLFBT/non_linear_models/non_linear_models.html" target="_blank"><span class="ic">🔗</span><span class="nm">Non-linear models </span><span class="badge externo">externo</span></a>
+<a class="item" href="archivos/Introduction to Neural Networks.pdf"><span class="ic">📄</span><span class="nm">Introduction to Neural Networks </span><span class="badge local">local</span></a></section>
+<section id="s3"><h2>Seleccionar sección Lab assignment 1 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="https://colab.research.google.com/github/samanemami/DLFBT-LAB/blob/main/Lab1/lab1_2026.ipynb" target="_blank"><span class="ic">🐍</span><span class="nm">Lab assignment 1 (colab notebook) </span><a class="ipynb" href="archivos/notebooks/Lab assignment 1 (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="https://posgrado.uam.es/mod/assign/view.php?id=1097386" target="_blank"><span class="ic">📝</span><span class="nm">Turn in lab assignment 1 </span><span class="badge moodle">moodle</span></a>
+<a class="item" href="archivos/Lab 1 Kickoff – Workflow, Code &amp; Submission.pdf"><span class="ic">📄</span><span class="nm">Lab 1 Kickoff – Workflow, Code &amp; Submission </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/Lab 1 - How to code a linear regression model.pdf"><span class="ic">📄</span><span class="nm">Lab 1 - How to code a linear regression model </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/Lab 1 - How to code a linear regression using TensorFlow.pdf"><span class="ic">📄</span><span class="nm">Lab 1 - How to code a linear regression using TensorFlow </span><span class="badge local">local</span></a>
+<a class="item" href="https://posgrado.uam.es/mod/assign/view.php?id=1112869" target="_blank"><span class="ic">📝</span><span class="nm">Grades on the first lab exam </span><span class="badge moodle">moodle</span></a></section>
+<section id="s4"><h2>Seleccionar sección Week 2 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="archivos/Shallow networks.pdf"><span class="ic">📄</span><span class="nm">Shallow networks </span><span class="badge local">local</span></a></section>
+<section id="s5"><h2>Seleccionar sección Week 3 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="archivos/Deep Feedforward Neural Networks.pdf"><span class="ic">📄</span><span class="nm">Deep Feedforward Neural Networks </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/XOR contest.pdf"><span class="ic">📄</span><span class="nm">XOR contest </span><span class="badge local">local</span></a>
+<a class="item" href="https://posgrado.uam.es/mod/assign/view.php?id=1097390" target="_blank"><span class="ic">📝</span><span class="nm">XOR contest turn in (recommended but not mandatory) </span><span class="badge moodle">moodle</span></a></section>
+<section id="s6"><h2>Seleccionar sección Lab assignment 2 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="https://colab.research.google.com/github/samanemami/DLFBT-LAB/blob/main/Lab2/lab2_2026.ipynb" target="_blank"><span class="ic">🐍</span><span class="nm">Lab assignment  2 (colab notebook) </span><a class="ipynb" href="archivos/notebooks/Lab assignment  2 (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="https://posgrado.uam.es/mod/assign/view.php?id=1097392" target="_blank"><span class="ic">📝</span><span class="nm">Submit Lab Assignment 2 </span><span class="badge moodle">moodle</span></a>
+<a class="item" href="https://posgrado.uam.es/mod/assign/view.php?id=1116293" target="_blank"><span class="ic">📝</span><span class="nm">Grades on the second lab exam </span><span class="badge moodle">moodle</span></a>
+<a class="item" href="archivos/Second Exam – Answer Key.pdf"><span class="ic">📄</span><span class="nm">Second Exam – Answer Key </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/Second Exam – Questions.pdf"><span class="ic">📄</span><span class="nm">Second Exam – Questions </span><span class="badge local">local</span></a></section>
+<section id="s7"><h2>Seleccionar sección Week 4 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="archivos/Optimization techniques.pdf"><span class="ic">📄</span><span class="nm">Optimization techniques </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/Important aspects for the evaluation of weeks 2-4.pdf"><span class="ic">📄</span><span class="nm">Important aspects for the evaluation of weeks 2-4 </span><span class="badge local">local</span></a></section>
+<section id="s8"><h2>Seleccionar sección Week 5 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<div class="label"><div><div><p><strong><span>Recurrent Neural Networks</span></strong></p></div>
+<a class="item" href="archivos/Recurrent Neural Networks (Slides).pdf"><span class="ic">📄</span><span class="nm">Recurrent Neural Networks (Slides) </span><span class="badge local">local</span></a>
+<a class="item" href="https://luisferuam.github.io/DLFBT/recurrent_neural_networks/recurrent_neural_networks.html" target="_blank"><span class="ic">🔗</span><span class="nm">Recurrent neural networks (colab notebook) </span><span class="badge externo">externo</span></a>
+<div class="label"><div><div><p><span><strong><span>Convolutional Neural Networks</span></strong></span></p></div>
+<a class="item" href="archivos/Convolutional Neural Networks (Slides).pdf"><span class="ic">📄</span><span class="nm">Convolutional Neural Networks (Slides) </span><span class="badge local">local</span></a>
+<a class="item" href="https://colab.research.google.com/github/luisferuam/luisferuam.github.io/blob/master/DLFBT/cnn_examples.ipynb" target="_blank"><span class="ic">🐍</span><span class="nm">CNN examples (colab notebook) </span><a class="ipynb" href="archivos/notebooks/CNN examples (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a></section>
+<section id="s9"><h2>Seleccionar sección Lab assignment 3 (Final project) 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="https://colab.research.google.com/github/samanemami/DLFBT-LAB/blob/main/Final_project/lab3_2026.ipynb" target="_blank"><span class="ic">🐍</span><span class="nm">Final project (colab notebook) </span><a class="ipynb" href="archivos/notebooks/Final project (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="https://github.com/samanemami/DLFBT-LAB/tree/main/Final_project#readme" target="_blank"><span class="ic">🔗</span><span class="nm">Project README.md </span><span class="badge externo">externo</span></a>
+<a class="item" href="https://posgrado.uam.es/mod/assign/view.php?id=1097410" target="_blank"><span class="ic">📝</span><span class="nm">Turn in lab final project </span><span class="badge moodle">moodle</span></a></section>
+<section id="s10"><h2>Seleccionar sección Week 6 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<div class="label"><div><div><p><span><strong><span>Hyperparameter tuning</span></strong></span></p></div>
+<a class="item" href="archivos/Hyperparameter tuning (slides).pdf"><span class="ic">📄</span><span class="nm">Hyperparameter tuning (slides) </span><span class="badge local">local</span></a>
+<a class="item" href="https://colab.research.google.com/drive/1J277OM_WyzTyrS8tyuOMHQv_sTG6cWUN?usp=sharing" target="_blank"><span class="ic">🐍</span><span class="nm">Keras Tuner (colab notebook) </span><a class="ipynb" href="archivos/notebooks/Keras Tuner (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="https://colab.research.google.com/drive/1C04hH2ytR03WlJvjY36uN82CSIDSD74H?usp=sharing" target="_blank"><span class="ic">🐍</span><span class="nm">Tensorboard (colab notebook) </span><a class="ipynb" href="archivos/notebooks/Tensorboard (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="https://colab.research.google.com/drive/15ueG8TAEsA8A-3hJ5jPvchIyyQxsD_Wz?usp=sharing" target="_blank"><span class="ic">🐍</span><span class="nm">HParams Dashboard (colab notebook) </span><a class="ipynb" href="archivos/notebooks/HParams Dashboard (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<div class="label"><div><div><p><span><strong><span>Deep Reinforcement Learning</span></strong></span></p></div>
+<a class="item" href="archivos/Introduction to Deep RL (slides).pdf"><span class="ic">📄</span><span class="nm">Introduction to Deep RL (slides) </span><span class="badge local">local</span></a>
+<a class="item" href="https://colab.research.google.com/drive/12BjhI8Q_G8Y4cWETKruL34GLRXZJxHKM" target="_blank"><span class="ic">🐍</span><span class="nm">DQN example (colab notebook) </span><a class="ipynb" href="archivos/notebooks/DQN example (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="archivos/DQN video - cartpole.mp4"><span class="ic">📄</span><span class="nm">DQN video - cartpole </span><span class="badge local">local</span></a>
+<a class="item" href="https://colab.research.google.com/drive/1Irf2Of66ZwccCyRJpi7NAf0XK3Sv3d_M?usp=sharing" target="_blank"><span class="ic">🐍</span><span class="nm">PG example (colab notebook) </span><a class="ipynb" href="archivos/notebooks/PG example (colab notebook).ipynb" title="Notebook local (.ipynb)">⬇ .ipynb</a><span class="badge colab">Colab</span></a>
+<a class="item" href="archivos/PG video - cartpole.mp4"><span class="ic">📄</span><span class="nm">PG video - cartpole </span><span class="badge local">local</span></a></section>
+<section id="s11"><h2>Seleccionar sección Past exams 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="archivos/[2020-2021] Solutions to exercises 1-5..pdf"><span class="ic">📄</span><span class="nm">[2020-2021] Solutions to exercises 1-5. </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/[2020-2021] Solutions to exercises 6-10..pdf"><span class="ic">📄</span><span class="nm">[2020-2021] Solutions to exercises 6-10. </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/[2024-2025] Solutions to exercises 6-10..pdf"><span class="ic">📄</span><span class="nm">[2024-2025] Solutions to exercises 6-10. </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/[2021-2022] Exam solutions (part 1).pdf"><span class="ic">📄</span><span class="nm">[2021-2022] Exam solutions (part 1) </span><span class="badge local">local</span></a></section>
+<section id="s12"><h2>Seleccionar sección Grades 
+                                                
+                                            
+                                                    
+                                                        
+                                                        
+                                                            
+                                                            Colapsar</h2>
+<a class="item" href="archivos/Grades final exam (October).pdf"><span class="ic">📄</span><span class="nm">Grades final exam (October) </span><span class="badge local">local</span></a>
+<a class="item" href="archivos/Final grades (exam + labs) for students who took the exam on October 16th.pdf"><span class="ic">📄</span><span class="nm">Final grades (exam + labs) for students who took the exam on October 16th </span><span class="badge local">local</span></a></section>
+</div>
+<footer>Backup local · los archivos marcados <b>LOCAL</b> estan en la carpeta <code>archivos/</code></footer>
+</body></html>
